@@ -1,7 +1,7 @@
 # Base images are pinned by digest, not tag. Tags are mutable, so a tag alone
 # means the image a build produces today need not match the one it produced
 # yesterday.
-FROM golang:1.27.4-alpine3.23@sha256:f70850ef6ce341e8b6427f677049145d63c0b7ce002d4d7e3d464828b1b96dcd AS builder
+FROM golang:1.27.5-alpine3.24@sha256:73ccbb50bd7aee45389a12248d61e76f144a841429551fd6208201b535b09868 AS builder
 
 WORKDIR /src
 
