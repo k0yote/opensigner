@@ -136,7 +136,7 @@ services:
     platform: linux/amd64
     # Pinned by digest for the same reason as the iframe above: the deploy
     # pipeline verifies this exact digest with gh attestation verify before use.
-    image: ghcr.io/openfort-xyz/shield@sha256:1bf04743dc86f7b27e5b6e09391c0244401f3c1bbc319a5bea991ff22e8d7288
+    image: ghcr.io/openfort-xyz/shield@sha256:5cf6b40784bc2cc2fed7a35dd80932079433ce25a753ee1072dcef589135bad8
     command: server
     depends_on:
       postgres:
