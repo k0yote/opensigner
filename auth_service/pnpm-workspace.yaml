@@ -19,3 +19,6 @@ overrides:
   "body-parser@>=2.0.0 <2.4.0": 2.4.0
   "qs@<6.16.1": 6.16.1
   "zod@<4.6.6": 4.6.7
+  # GHSA-rfgr-cjwv-66j6 (ReDoS in range parsing), reached via
+  # better-auth > drizzle-orm > better-sqlite3 > prebuild-install > node-abi.
+  "semver@>=7.0.0 <7.8.6": 7.8.6
